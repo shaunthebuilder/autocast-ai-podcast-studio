@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AutoCast Studio</title>
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="app-shell">
+      <header class="topbar glass-panel glass-panel--dense">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+          </div>
+          <div>
+            <p class="brand-kicker">AutoCast</p>
+            <h1 class="brand-name">Podcast Studio</h1>
+          </div>
+        </div>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a class="is-current" href="/">Dashboard</a>
+          <a href="#persona-studio">Personas</a>
+          <a href="#recent-jobs">Recent Jobs</a>
+          <a href="#health-panel">Live Stack</a>
+        </nav>
+        <div class="topbar-meta">
+          <span class="pill pill--live">Local-first</span>
+          <span class="pill pill--soft">{{ source_policy_label }}</span>
+        </div>
+      </header>
+
+      <main class="dashboard-layout">
+        <section class="hero hero--dashboard">
+          <div class="hero-aura" aria-hidden="true"></div>
+          <p class="hero-kicker">AutoCast Studio · Local AI podcast production</p>
+          <h2 class="hero-title">
+            Turn a knotty topic into a magnetic show,
+            <span>without losing the receipts.</span>
+          </h2>
+          <p class="hero-copy">
+            AutoCast hunts through curated reference, official, news, video, analysis,
+            and corroborating social sources, shapes the story into a punchy two-host
+            episode, and keeps every source, script, and audio artifact visible while
+            the studio does its thing.
+          </p>
+          {% if fixture_mode %}
+          <p class="banner">Fixture mode is enabled. Live readiness checks are bypassed.</p>
+          {% endif %}
+        </section>
+
+        <section class="dashboard-grid">
+          <aside id="health-panel" class="glass-panel stack-panel">
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">System Readiness</p>
+                <h3 class="section-title">What your machine can do right now</h3>
+              </div>
+              <span class="status-dot"></span>
+            </div>
+
+            <p id="health-status" class="health-summary">Checking live readiness…</p>
+            <div id="readiness-grid" class="readiness-grid" aria-live="polite"></div>
+            <ul id="health-checks" class="health-check-grid" aria-live="polite"></ul>
+          </aside>
+
+          <section class="glass-panel composer-panel">
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">Configure New Episode</p>
+                <h3 class="section-title">Set the brief, then let the studio run</h3>
+              </div>
+              <span class="pill pill--soft">{{ source_policy_label }}</span>
+            </div>
+
+            <form id="create-form" class="composer-form">
+              <label class="field field--wide">
+                <span class="field-label">Topic</span>
+                <input type="text" name="topic" placeholder="How container shipping changed global trade" required />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Audience</span>
+                <input type="text" name="audience" placeholder="Who should this feel written for?" />
+                <span class="field-help">Tells AutoCast how smart, breezy, or technical to sound.</span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Angle</span>
+                <input type="text" name="angle" placeholder="What lens should the episode emphasize?" />
+                <span class="field-help">Gives the episode its point of view instead of covering everything at once.</span>
+              </label>
+
+              <div class="field field--wide">
+                <span class="field-label">Generation mode</span>
+                <div class="mode-picker" role="tablist" aria-label="Generation mode">
+                  <button
+                    class="mode-chip{% if default_mode == 'quality' %} is-active{% endif %}"
+                    type="button"
+                    data-mode="quality"
+                    aria-pressed="{% if default_mode == 'quality' %}true{% else %}false{% endif %}"
+                  >
+                    <strong>Liquid</strong>
+                    <span>Best writing and premium voice render</span>
+                  </button>
+                  <button
+                    class="mode-chip{% if default_mode == 'fast' %} is-active{% endif %}"
+                    type="button"
+                    data-mode="fast"
+                    aria-pressed="{% if default_mode == 'fast' %}true{% else %}false{% endif %}"
+                  >
+                    <strong>Fast</strong>
+                    <span>Quicker draft lane with lighter generation</span>
+                  </button>
+                </div>
+                <select name="mode" class="sr-only" aria-hidden="true">
+                  <option value="quality" {% if default_mode == "quality" %}selected{% endif %}>quality</option>
+                  <option value="fast" {% if default_mode == "fast" %}selected{% endif %}>fast</option>
+                </select>
+              </div>
+
+              <section class="voice-selector-shell field field--wide" aria-labelledby="voice-library-label">
+                <div class="voice-selector-header">
+                  <div>
+                    <span id="voice-library-label" class="field-label">Voice personas</span>
+                    <span class="field-help">Pick two certified personas before the studio writes and renders the episode.</span>
+                  </div>
+                  <span id="composer-persona-pill" class="pill pill--soft">Loading personas…</span>
+                </div>
+                <p id="persona-selection-note" class="field-help">
+                  Create and certify at least two personas to unlock podcast generation.
+                </p>
+
+                <div class="voice-selector-grid">
+                  <article class="voice-slot-card" data-slot="host_a">
+                    <div class="voice-slot-topline">
+                      <span class="section-kicker">Host Persona A</span>
+                      <span class="voice-slot-role">Lead pressure</span>
+                    </div>
+                    <label class="field">
+                      <span class="field-label">Select persona</span>
+                      <select id="voice-host-a-select" name="host_a_persona_id" required></select>
+                    </label>
+                    <div id="voice-host-a-meta" class="voice-persona-meta">Loading persona library…</div>
+                    <div class="voice-preview-actions">
+                      <button
+                        id="voice-host-a-preview"
+                        class="ghost-button"
+                        type="button"
+                        data-slot="host_a"
+                        disabled
+                      >
+                        Preview Voice
+                      </button>
+                      <span id="voice-host-a-preview-status" class="voice-preview-status">No preview yet.</span>
+                    </div>
+                    <audio id="voice-host-a-player" class="voice-preview-player" controls preload="none" hidden></audio>
+                  </article>
+
+                  <article class="voice-slot-card" data-slot="host_b">
+                    <div class="voice-slot-topline">
+                      <span class="section-kicker">Host Persona B</span>
+                      <span class="voice-slot-role">Calm rebuttal</span>
+                    </div>
+                    <label class="field">
+                      <span class="field-label">Select persona</span>
+                      <select id="voice-host-b-select" name="host_b_persona_id" required></select>
+                    </label>
+                    <div id="voice-host-b-meta" class="voice-persona-meta">Loading persona library…</div>
+                    <div class="voice-preview-actions">
+                      <button
+                        id="voice-host-b-preview"
+                        class="ghost-button"
+                        type="button"
+                        data-slot="host_b"
+                        disabled
+                      >
+                        Preview Voice
+                      </button>
+                      <span id="voice-host-b-preview-status" class="voice-preview-status">No preview yet.</span>
+                    </div>
+                    <audio id="voice-host-b-player" class="voice-preview-player" controls preload="none" hidden></audio>
+                  </article>
+                </div>
+              </section>
+
+              <label class="field field--metric">
+                <span class="field-label">Target length</span>
+                <input
+                  type="number"
+                  name="target_length_min"
+                  min="6"
+                  max="{{ max_target_length_min }}"
+                  value="{{ default_target_length_min }}"
+                />
+                <span class="field-help">Aim for a crisp listen. AutoCast keeps the final cut under 10 minutes.</span>
+              </label>
+
+              <div class="composer-metadata field field--metric">
+                <span class="field-label">Connected research surfaces</span>
+                <div class="source-lockup">
+                  <span class="source-chip">Wikipedia</span>
+                  <span class="source-chip">YouTube</span>
+                </div>
+                <span class="field-help">Just the visible source stack. No mystery search results, no hidden crawling.</span>
+              </div>
+
+              <p id="create-error" class="form-error" hidden></p>
+
+              <button class="primary-action" type="submit">
+                <span class="button-spinner" aria-hidden="true"></span>
+                <span class="button-copy">
+                  <span>Generate Episode</span>
+                  <small>AutoCast will jump you straight into the studio</small>
+                </span>
+              </button>
+            </form>
+          </section>
+        </section>
+
+        <section id="persona-studio" class="glass-panel persona-studio-panel">
+          <div class="section-heading section-heading--inline">
+            <div>
+              <p class="section-kicker">Persona Studio</p>
+              <h3 class="section-title">Train, certify, preview, and manage reusable voices</h3>
+            </div>
+            <div class="persona-toolbar">
+              <span id="persona-total-pill" class="pill pill--soft">0 personas</span>
+              <span id="persona-certified-pill" class="pill pill--live">0 certified</span>
+            </div>
+          </div>
+
+          <div class="persona-studio-grid">
+            <form id="persona-create-form" class="persona-create-form" enctype="multipart/form-data">
+              <label class="field">
+                <span class="field-label">Persona name</span>
+                <input
+                  type="text"
+                  name="display_name"
+                  placeholder="Marina Vale"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Training source</span>
+                <select id="persona-source-type" name="source_type">
+                  <option value="upload">Local audio file</option>
+                  <option value="youtube">YouTube link</option>
+                </select>
+                <span class="field-help">Use clean single-speaker material for the most stable certification.</span>
+              </label>
+
+              <label id="persona-youtube-field" class="field field--wide" hidden>
+                <span class="field-label">YouTube URL</span>
+                <input
+                  type="url"
+                  name="youtube_url"
+                  placeholder="https://www.youtube.com/watch?v=..."
+                />
+              </label>
+
+              <label id="persona-upload-field" class="field field--wide">
+                <span class="field-label">Audio file</span>
+                <input
+                  type="file"
+                  name="file"
+                  accept=".wav,.mp3,.m4a,.aac,.flac,.mp4,.mov,.mkv,.webm"
+                />
+                <span class="field-help">AutoCast normalizes audio to mono 24 kHz WAV before certification.</span>
+              </label>
+
+              <p id="persona-create-feedback" class="form-error" hidden></p>
+
+              <button class="primary-button" type="submit">
+                Create Persona
+              </button>
+            </form>
+
+            <div class="persona-library-shell">
+              <p id="persona-library-note" class="health-summary">
+                Create personas from a local file or a YouTube link, wait for certification, then cast any two certified personas into a podcast.
+              </p>
+
+              <div id="persona-preview-dock" class="persona-preview-dock" hidden>
+                <div>
+                  <p class="section-kicker">Persona Preview</p>
+                  <h4 id="persona-preview-title">No preview selected</h4>
+                  <p id="persona-preview-status" class="voice-preview-status">Preview a certified persona to audition it here.</p>
+                </div>
+                <audio id="persona-preview-player" class="voice-preview-player" controls preload="none"></audio>
+              </div>
+
+              <div id="persona-list" class="persona-list" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="recent-jobs" class="jobs-section">
+          <div class="section-heading section-heading--inline">
+            <div>
+              <p class="section-kicker">Recent Jobs</p>
+              <h3 class="section-title">Recent runs, ready to reopen or replay</h3>
+            </div>
+            <div class="jobs-toolbar">
+              <span id="jobs-count" class="jobs-count">{{ dashboard_jobs|length }} visible</span>
+              <button id="delete-all-jobs" class="ghost-button" type="button">Delete All Jobs</button>
+            </div>
+          </div>
+
+          <p id="dashboard-feedback" class="form-error" hidden></p>
+
+          <div id="job-list" class="job-card-grid">
+            {% for job in dashboard_jobs %}
+            <article class="glass-panel job-card job-card--{{ job.status_tone }}" data-job-id="{{ job.job_id }}">
+              <div class="job-card-topline">
+                <span class="status-badge status-badge--{{ job.status_tone }}">{{ job.status_label }}</span>
+                <span class="job-meta">{{ job.updated_label }}</span>
+              </div>
+              <h4 class="job-title">
+                <a href="/jobs/{{ job.job_id }}">{{ job.topic }}</a>
+              </h4>
+              <p class="job-stage">{{ job.current_stage_label }}</p>
+              {% if job.voice_pair_label %}
+              <p class="job-voice-pair">{{ job.voice_pair_label }}</p>
+              {% endif %}
+              {% if job.warning_preview %}
+              <p class="job-warning">{{ job.warning_preview }}</p>
+              {% else %}
+              <p class="job-warning job-warning--empty">No active warnings.</p>
+              {% endif %}
+              <div class="job-progress">
+                <div class="job-progress-bar">
+                  <span style="width: {{ job.progress_percent }}%"></span>
+                </div>
+                <div class="job-progress-meta">
+                  <span>{{ job.progress_percent }}%</span>
+                  <span>{{ job.warning_count }} warnings</span>
+                </div>
+              </div>
+              <div class="job-card-actions">
+                {% if job.playable_audio_url %}
+                <button
+                  class="ghost-button js-play-job"
+                  type="button"
+                  data-audio-url="{{ job.playable_audio_url }}"
+                  data-job-title="{{ job.topic }}"
+                >
+                  Play
+                </button>
+                {% else %}
+                <button class="ghost-button" type="button" disabled>Play</button>
+                {% endif %}
+                <a class="ghost-action" href="/jobs/{{ job.job_id }}">Open Studio</a>
+                <button
+                  class="ghost-button js-delete-job"
+                  type="button"
+                  data-job-id="{{ job.job_id }}"
+                  {% if not job.delete_allowed %}disabled title="{{ job.delete_reason }}"{% endif %}
+                >
+                  Delete
+                </button>
+              </div>
+            </article>
+            {% else %}
+            <article class="glass-panel empty-card">
+              <h4>No jobs yet</h4>
+              <p>Kick off the first episode and this dashboard turns into your control room.</p>
+            </article>
+            {% endfor %}
+          </div>
+
+          <section id="dashboard-player" class="glass-panel audio-panel dashboard-player" hidden>
+            <div class="audio-topline">
+              <div>
+                <p class="section-kicker">Quick Preview</p>
+                <h3 id="dashboard-player-title" class="section-title">Select a generated episode to play</h3>
+              </div>
+            </div>
+            <audio id="dashboard-audio-player" controls preload="none"></audio>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

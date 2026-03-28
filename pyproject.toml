@@ -1,0 +1,126 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autocast-podcast-studio"
+version = "0.1.0"
+description = "Local-first AI podcast studio for research-backed two-host episodes with certified voice personas on Apple Silicon."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.13,<3.14"
+keywords = [
+  "ai",
+  "podcast",
+  "local-first",
+  "tts",
+  "fastapi",
+  "mlx",
+  "apple-silicon",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Web Environment",
+  "Framework :: FastAPI",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: MacOS :: MacOS X",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "feedparser>=6.0.11",
+  "fastapi>=0.116.0",
+  "httpx>=0.28.0",
+  "jinja2>=3.1.6",
+  "librosa>=0.11.0",
+  "numpy>=2.2.0",
+  "pydantic>=2.11.0",
+  "pydantic-settings>=2.7.0",
+  "python-multipart>=0.0.20",
+  "python-dotenv>=1.0.1",
+  "requests>=2.32.5",
+  "soundfile>=0.13.1",
+  "sqlalchemy>=2.0.38",
+  "trafilatura>=2.0.0",
+  "typer>=0.15.2",
+  "uvicorn[standard]>=0.34.0",
+  "yt-dlp>=2026.1.1",
+  "youtube-transcript-api>=1.2.3",
+]
+
+[project.urls]
+Repository = "https://github.com/shaunthebuilder/autocast-ai-podcast-studio"
+Issues = "https://github.com/shaunthebuilder/autocast-ai-podcast-studio/issues"
+Documentation = "https://github.com/shaunthebuilder/autocast-ai-podcast-studio/tree/main/docs"
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.15.0",
+  "playwright>=1.52.0",
+  "pytest>=8.4.0",
+  "pytest-asyncio>=1.0.0",
+  "ruff>=0.11.0",
+]
+live = [
+  "mlx==0.31.0",
+  "mlx-lm==0.31.0",
+  "mlx-vlm==0.3.12",
+  "transformers==5.3.0",
+  "yt-dlp-ejs==0.5.0",
+  "misaki==0.7.4",
+  "num2words==0.5.14",
+  "phonemizer==3.3.0",
+  "spacy==3.8.11",
+]
+
+[project.scripts]
+autocast = "app.main:cli"
+
+[tool.setuptools]
+packages = [
+  "app",
+  "app.api",
+  "app.core",
+  "app.db",
+  "app.schemas",
+  "app.services",
+  "app.services.artifacts",
+  "app.services.llm",
+  "app.services.orchestrator",
+  "app.services.research",
+  "app.services.script",
+  "app.services.sources",
+  "app.services.tts",
+  "app.services.verification",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "I",
+  "UP",
+  "B",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.mypy]
+python_version = "3.13"
+strict = false
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unused_configs = true

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ job.topic }} · AutoCast Studio</title>
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body data-page="job" data-job-id="{{ job_id }}">
+    <div class="app-shell">
+      <header class="topbar glass-panel glass-panel--dense">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+          </div>
+          <div>
+            <p class="brand-kicker">AutoCast</p>
+            <h1 class="brand-name">Studio Session</h1>
+          </div>
+        </div>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a href="/">Dashboard</a>
+          <a href="#status-panel">Pipeline</a>
+          <a href="#evidence-cards">Evidence</a>
+          <a href="#script-preview">Script</a>
+          <a href="#audio-master">Audio</a>
+        </nav>
+        <div class="topbar-meta">
+          <span class="pill pill--live">{{ source_policy_label }}</span>
+        </div>
+      </header>
+
+      <main class="studio-layout">
+        <section class="studio-hero glass-panel">
+          <div>
+            <p class="hero-kicker">Active pipeline · local production session</p>
+            <h2 class="studio-title">{{ job.topic }}</h2>
+            <p id="job-status" class="studio-status">{{ job.status }} · {{ job.current_stage }}</p>
+            <p id="selected-voices" class="studio-voice-pair">Loading selected voice personas…</p>
+          </div>
+          <div class="studio-actions">
+            <a class="ghost-action" href="/artifacts/{{ job_id }}/manifest.json">Share Artifacts</a>
+            <button
+              id="delete-job"
+              class="ghost-button"
+              type="button"
+              {% if job.status in ["running", "queued"] %}disabled title="Running jobs cannot be deleted yet."{% endif %}
+            >
+              Delete Project
+            </button>
+            <a class="primary-action primary-action--compact" href="#audio-master">
+              <span>Open Final Mix</span>
+              <small>Jump to the rendered audio master</small>
+            </a>
+          </div>
+        </section>
+
+        <section class="studio-grid">
+          <aside class="glass-panel pipeline-panel">
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">Pipeline</p>
+                <h3 class="section-title">Stage-by-stage progress</h3>
+              </div>
+            </div>
+            <div id="status-panel" class="status-panel"></div>
+            <ol id="pipeline-steps" class="pipeline-steps" aria-live="polite"></ol>
+          </aside>
+
+          <section class="glass-panel evidence-panel">
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">Safety Scrub and Viewpoints</p>
+                <h3 class="section-title">What the episode can say as fact, and what must stay attributed</h3>
+              </div>
+              <span class="pill pill--soft">{{ source_policy_label }}</span>
+            </div>
+            <div id="research-panel" class="research-brief">Loading research brief…</div>
+            <div id="evidence-cards" class="evidence-grid"></div>
+          </section>
+
+          <section class="glass-panel source-panel">
+            <div class="section-heading section-heading--inline">
+              <div>
+                <p class="section-kicker">Raw Source Library</p>
+                <h3 class="section-title">Only the visible source set</h3>
+              </div>
+              <span class="jobs-count">{{ source_policy_label }}</span>
+            </div>
+            <ul id="sources-panel" class="source-list" aria-live="polite"></ul>
+          </section>
+
+          <section class="glass-panel script-panel">
+            <div class="section-heading section-heading--inline">
+              <div>
+                <p class="section-kicker">Script Studio</p>
+                <h3 class="section-title">Edit the generated dialogue and rerender</h3>
+              </div>
+              <div class="script-actions">
+                <button id="save-script" class="ghost-button" type="button">Save Script</button>
+                <button id="rerender-script" class="primary-button" type="button">Re-render Audio</button>
+              </div>
+            </div>
+
+            <div id="script-preview" class="script-preview" aria-live="polite"></div>
+
+            <label class="editor-shell">
+              <span class="field-label">Structured turn editor</span>
+              <textarea id="script-editor" rows="14"></textarea>
+            </label>
+          </section>
+        </section>
+
+        <section id="audio-master" class="glass-panel audio-panel">
+          <div class="audio-topline">
+            <div>
+              <p class="section-kicker">Audio Master</p>
+              <h3 class="section-title">Rendered output, artifact actions, and run console</h3>
+            </div>
+            <div id="audio-summary" class="audio-summary-chip">Waiting for render…</div>
+          </div>
+
+          <div class="audio-master-grid">
+            <div class="audio-player-wrap">
+              <div class="waveform-ornament" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <audio id="audio-player" controls preload="none"></audio>
+            </div>
+
+            <div class="artifact-panel">
+              <p class="section-kicker">Artifact Actions</p>
+              <div id="artifact-links" class="artifact-links"></div>
+            </div>
+          </div>
+
+          <div class="console-panel">
+            <div class="console-header">
+              <span>Console</span>
+              <span class="pill pill--live">Live Studio Feed</span>
+            </div>
+            <pre id="console-lines" class="console-output">Waiting for pipeline logs…</pre>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

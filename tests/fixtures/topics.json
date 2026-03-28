@@ -1,0 +1,694 @@
+{
+    "container_shipping": {
+        "topic": "How container shipping changed global trade",
+        "freshness_policy": "stable",
+        "wikipedia_pages": [
+            {
+                "title": "Intermodal container",
+                "url": "https://en.wikipedia.org/wiki/Intermodal_container",
+                "page_id": "15537",
+                "revision_id": "1261020001",
+                "last_updated_at": "2026-02-21T00:00:00+00:00",
+                "lead": "An intermodal container is a standardized reusable steel box used across ships, rail, and trucks without reloading the cargo itself.",
+                "sections": {
+                    "History": "Standardized container sizes reduced handling labor and cargo damage. Malcolm McLean's rollout accelerated adoption in the mid twentieth century.",
+                    "Economics": "Containerization lowered shipping costs, improved predictability, and enabled global supply chains to scale.",
+                    "Ports": "Ports were redesigned around cranes, yards, and inland links to handle containers efficiently."
+                }
+            },
+            {
+                "title": "Containerization",
+                "url": "https://en.wikipedia.org/wiki/Containerization",
+                "page_id": "7145",
+                "revision_id": "1260781454",
+                "last_updated_at": "2026-02-18T00:00:00+00:00",
+                "lead": "Containerization is a freight system built around standardized containers and specialized handling equipment.",
+                "sections": {
+                    "Impact": "Containerization changed logistics by compressing loading time, reducing theft, and making long-distance sourcing easier.",
+                    "Labor": "The shift reduced dock labor demand and changed how ports and warehouse networks were organized.",
+                    "Global trade": "Manufacturers could spread production across countries once transport became more predictable and cheaper."
+                }
+            }
+        ],
+        "youtube_videos": [
+            {
+                "video_id": "yt_ship_01",
+                "url": "https://www.youtube.com/watch?v=yt_ship_01",
+                "title": "How Shipping Containers Took Over the World",
+                "channel_name": "Practical History",
+                "channel_id": "practical_history",
+                "upload_date": "2024-06-14",
+                "duration_seconds": 940,
+                "description": "A history of standardized containers, ports, and supply chains.",
+                "chapters": [
+                    "Before containers",
+                    "Malcolm McLean",
+                    "Port redesign",
+                    "Global trade"
+                ],
+                "transcript_quality": "manual_en",
+                "transcript_segments": [
+                    "Before containerization, cargo had to be loaded piece by piece, which meant long port stays and high labor costs.",
+                    "Standardized boxes let the same cargo move from truck to ship to rail with far less handling.",
+                    "The system rewarded ports that invested in cranes, yard space, and inland connections."
+                ]
+            },
+            {
+                "video_id": "yt_ship_02",
+                "url": "https://www.youtube.com/watch?v=yt_ship_02",
+                "title": "Containerization and the Reinvention of Ports",
+                "channel_name": "Logistics Lab",
+                "channel_id": "logistics_lab",
+                "upload_date": "2025-03-12",
+                "duration_seconds": 1180,
+                "description": "Explains why containers changed the economics of ports and shipping schedules.",
+                "chapters": [
+                    "Breakbulk costs",
+                    "Crane economics",
+                    "Hub ports",
+                    "Supply chain reliability"
+                ],
+                "transcript_quality": "generated_en",
+                "transcript_segments": [
+                    "Container cranes concentrate huge amounts of cargo handling into a small number of planned moves.",
+                    "Reliability mattered as much as raw speed because manufacturers could now plan around regular schedules.",
+                    "Modern port competition often comes down to berth productivity and inland logistics."
+                ]
+            },
+            {
+                "video_id": "yt_ship_03",
+                "url": "https://www.youtube.com/watch?v=yt_ship_03",
+                "title": "Why the Box Matters: Supply Chains and Standardization",
+                "channel_name": "Economics Unpacked",
+                "channel_id": "economics_unpacked",
+                "upload_date": "2023-11-02",
+                "duration_seconds": 760,
+                "description": "A short explainer on cost reductions and global manufacturing.",
+                "chapters": ["The box", "Factory geography", "Inventory", "Trade patterns"],
+                "transcript_quality": "manual_en",
+                "transcript_segments": [
+                    "The container did not just make transport cheaper; it made it more legible and schedulable.",
+                    "That predictability helped firms split production across countries without losing track of timing.",
+                    "The result was a different map of global manufacturing."
+                ]
+            },
+            {
+                "video_id": "yt_ship_04",
+                "url": "https://www.youtube.com/watch?v=yt_ship_04",
+                "title": "Container Shipping Misconceptions",
+                "channel_name": "Trade Notes",
+                "channel_id": "trade_notes",
+                "upload_date": "2025-09-05",
+                "duration_seconds": 610,
+                "description": "Corrects common myths about ships, ports, and why containers changed cost structures.",
+                "chapters": ["Bigger ships", "Ports", "Labor", "What changed"],
+                "transcript_quality": "generated_en",
+                "transcript_segments": [
+                    "The magic was not just bigger ships. It was standardization across the whole transport chain.",
+                    "Containers moved risk and cost out of the messy handoff points where cargo used to be broken apart and reassembled.",
+                    "That changed labor, insurance, and inventory practices all at once."
+                ]
+            }
+        ],
+        "web_articles": [
+            {
+                "title": "How standard containers rewired supply chains",
+                "url": "https://www.ft.com/content/container-supply-chains",
+                "canonical_url": "https://www.ft.com/content/container-supply-chains",
+                "domain": "ft.com",
+                "author": "FT Logistics Desk",
+                "published_at": "2025-12-04T08:00:00+00:00",
+                "source_family": "news",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "container shipping analysis",
+                "cleaned_text": "Containerization lowered transport costs because the same box could move across truck, rail, and ship without repacking. That let inventory planning, factory placement, and port investment work as one coordinated system. Analysts argue the real gain was reliability as much as price because firms could schedule around predictable vessel and rail connections. The side effect was a new geography of warehousing, inland distribution, and port concentration."
+            },
+            {
+                "title": "Ports that won the container age",
+                "url": "https://www.reuters.com/world/ports-container-age",
+                "canonical_url": "https://www.reuters.com/world/ports-container-age",
+                "domain": "reuters.com",
+                "author": "Reuters",
+                "published_at": "2026-01-16T10:00:00+00:00",
+                "source_family": "news",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "gdelt",
+                "discovery_query": "container shipping Reuters analysis",
+                "cleaned_text": "Port competition shifted toward crane productivity, yard throughput, and inland rail connectivity once container traffic scaled globally. Officials and carriers now treat berth time and truck turnaround as hard competitive variables. Researchers say the ports that invested earliest in large-scale yard systems gained lasting advantages in route networks and logistics clustering."
+            },
+            {
+                "title": "The hidden inventory revolution behind containerization",
+                "url": "https://www.bbc.com/news/business-container-inventory",
+                "canonical_url": "https://www.bbc.com/news/business-container-inventory",
+                "domain": "bbc.com",
+                "author": "BBC Business",
+                "published_at": "2025-10-09T11:30:00+00:00",
+                "source_family": "analysis",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "container shipping why it mattered",
+                "cleaned_text": "The biggest commercial effect of containerization was not just faster loading but confidence in arrival windows. That confidence let firms reduce buffers, spread production, and move warehousing inland. Critics note that the same efficiency also increased systemic dependence on a small number of chokepoints."
+            }
+        ],
+        "news_articles": [
+            {
+                "title": "Why the humble box changed trade",
+                "url": "https://www.apnews.com/article/container-box-trade",
+                "canonical_url": "https://www.apnews.com/article/container-box-trade",
+                "domain": "apnews.com",
+                "author": "AP",
+                "published_at": "2026-02-03T12:00:00+00:00",
+                "source_family": "news",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "gdelt",
+                "discovery_query": "container shipping AP",
+                "cleaned_text": "Containerization changed trade because standard units compressed the time and uncertainty involved in moving cargo between transport modes. Economists say the shift rewarded integrated logistics networks, not just bigger ships. Labor historians stress that the same change reordered port work and bargaining power."
+            }
+        ],
+        "official_documents": [
+            {
+                "title": "UNCTAD review of maritime transport overview",
+                "url": "https://unctad.org/review-maritime-transport-overview",
+                "canonical_url": "https://unctad.org/review-maritime-transport-overview",
+                "domain": "unctad.org",
+                "author": "UNCTAD",
+                "published_at": "2025-09-22T09:00:00+00:00",
+                "source_family": "official",
+                "platform": "official",
+                "reliability_tier": "A",
+                "discovery_channel": "searxng",
+                "discovery_query": "container shipping official report",
+                "cleaned_text": "Official maritime reviews describe containerization as a systems transformation linking ship design, port infrastructure, inland transport, and trade facilitation. The reports emphasize that cost reduction and reliability improved together, while also making global commerce more dependent on resilient logistics corridors."
+            }
+        ],
+        "reddit_posts": [
+            {
+                "title": "Dockworker explains why containers changed everything",
+                "url": "https://www.reddit.com/r/logistics/comments/container_post",
+                "text": "Former dockworker here: the real shift was fewer messy handoffs and more scheduled crane moves. Theft, breakage, and port chaos all changed when the box became standard.",
+                "domain": "reddit.com",
+                "author": "dock_ops_1978",
+                "published_at": "2026-02-12T06:00:00+00:00",
+                "platform": "reddit",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "reddit",
+                "discovery_query": "container shipping reaction",
+                "social_metrics": {"score": 124, "comments": 39}
+            }
+        ],
+        "bluesky_posts": [
+            {
+                "title": "The container story is really an inventory story",
+                "url": "at://did:plc:container/post/1",
+                "text": "The container story is really an inventory story. Once arrival windows got predictable, firms reorganized everything upstream and downstream.",
+                "domain": "bsky.app",
+                "author": "supplychainhistorian.bsky.social",
+                "published_at": "2026-02-14T14:00:00+00:00",
+                "platform": "bluesky",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "bluesky",
+                "discovery_query": "container shipping social posts",
+                "social_metrics": {"likes": 180, "reposts": 34, "replies": 12}
+            }
+        ],
+        "mastodon_posts": [
+            {
+                "title": "Port planners still live in the world the box created",
+                "url": "https://mastodon.social/@ports/111",
+                "text": "Port planners still live in the world the box created: crane rates, yard throughput, truck turn times, and inland rail slots.",
+                "domain": "mastodon.social",
+                "author": "ports@mastodon.social",
+                "published_at": "2026-02-10T09:00:00+00:00",
+                "platform": "mastodon",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "mastodon",
+                "discovery_query": "container shipping social posts",
+                "social_metrics": {"reblogs": 16, "favourites": 42, "replies": 5}
+            }
+        ],
+        "insufficiency_reason": null
+    },
+    "gpt54_release": {
+        "topic": "OpenAI GPT-5.4 release in March 2026",
+        "freshness_policy": "freshness-sensitive",
+        "wikipedia_pages": [
+            {
+                "title": "GPT-5.4",
+                "url": "https://en.wikipedia.org/wiki/GPT-5.4",
+                "page_id": "92541",
+                "revision_id": "1360011001",
+        "last_updated_at": "2026-03-19T22:37:05+00:00",
+                "lead": "GPT-5.4 is a large language model released in March 2026 with expanded context handling and stronger tool use.",
+                "sections": {
+                    "Release": "Coverage of GPT-5.4 highlighted a larger context window, better tool use, and stronger benchmark performance.",
+                    "Debate": "Critics questioned whether benchmark gains fully translated into reliable day-to-day reasoning."
+                }
+            }
+        ],
+        "youtube_videos": [
+            {
+                "video_id": "yt_gpt54_01",
+                "url": "https://www.youtube.com/watch?v=yt_gpt54_01",
+                "title": "GPT-5.4 Review: What's Real vs Marketing Hype (2026)",
+                "channel_name": "AI Breakdown",
+                "channel_id": "ai_breakdown",
+        "upload_date": "2026-03-19",
+                "duration_seconds": 810,
+                "description": "A review of GPT-5.4 launch claims and practical limitations.",
+                "chapters": ["Launch claims", "Benchmarks", "Tool use", "Limitations"],
+                "transcript_quality": "manual_en",
+                "transcript_segments": [
+                    "The launch narrative focused on bigger context and more autonomous tool use.",
+                    "The harder question is whether benchmark gains show up as steady real-world reliability.",
+                    "Some testers praised the model's workflow range while others said the gap between demos and messy work remains real."
+                ]
+            },
+            {
+                "video_id": "yt_gpt54_02",
+                "url": "https://www.youtube.com/watch?v=yt_gpt54_02",
+                "title": "OpenAI GPT-5.4 and the New Agent Race",
+                "channel_name": "ML Newsroom",
+                "channel_id": "ml_newsroom",
+        "upload_date": "2026-03-18",
+                "duration_seconds": 920,
+                "description": "A recent explainer on GPT-5.4, agents, and competitive positioning.",
+                "chapters": ["Agent workflows", "Context windows", "Developer reaction"],
+                "transcript_quality": "generated_en",
+                "transcript_segments": [
+                    "The release matters because it moves the conversation from chat quality toward delegated task execution.",
+                    "Developers immediately asked whether the product economics and reliability really support everyday agentic use.",
+                    "That debate is where the launch becomes more interesting than the headline benchmarks."
+                ]
+            }
+        ],
+        "news_articles": [
+            {
+                "title": "OpenAI unveils GPT-5.4 with bigger context and computer-use push",
+                "url": "https://www.reuters.com/technology/openai-gpt54-launch",
+                "canonical_url": "https://www.reuters.com/technology/openai-gpt54-launch",
+                "domain": "reuters.com",
+                "author": "Reuters",
+        "published_at": "2026-03-19T18:30:00+00:00",
+                "source_family": "news",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "gdelt",
+                "discovery_query": "OpenAI GPT-5.4 latest updates",
+                "cleaned_text": "Reuters reported that OpenAI unveiled GPT-5.4 with a larger context window and stronger emphasis on computer-use workflows. The coverage focused on developer adoption questions, benchmark claims, and competitive pressure from rival model providers."
+            },
+            {
+                "title": "Why GPT-5.4 is being judged on workflow reliability, not just scores",
+                "url": "https://www.bbc.com/news/technology-gpt54-workflows",
+                "canonical_url": "https://www.bbc.com/news/technology-gpt54-workflows",
+                "domain": "bbc.com",
+                "author": "BBC Technology",
+        "published_at": "2026-03-20T08:45:00+00:00",
+                "source_family": "analysis",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "OpenAI GPT-5.4 expert analysis",
+                "cleaned_text": "Analysts argued that GPT-5.4 would be judged less on benchmark leadership and more on whether it could sustain useful multi-step workflows without collapsing under ambiguity. Supporters described the release as a major product step, while skeptics said the marketing still outran the operational evidence."
+            },
+            {
+                "title": "Developers test GPT-5.4 on longer delegated workflows after launch",
+                "url": "https://www.theguardian.com/technology/2026/mar/15/gpt-5-4-delegated-workflows",
+                "canonical_url": "https://www.theguardian.com/technology/2026/mar/15/gpt-5-4-delegated-workflows",
+                "domain": "theguardian.com",
+                "author": "Guardian Tech",
+        "published_at": "2026-03-20T13:30:00+00:00",
+                "source_family": "news",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "gdelt",
+                "discovery_query": "OpenAI GPT-5.4 latest workflow tests",
+                "cleaned_text": "Early testers said GPT-5.4 looked strongest when it could chain tools and recover from minor failures without losing the thread of a task. The coverage emphasized that the launch would be judged on supervision, workflow durability, and whether delegated work stayed dependable under pressure."
+            }
+        ],
+        "official_documents": [
+            {
+                "title": "OpenAI GPT-5.4 launch notes",
+                "url": "https://openai.com/index/gpt-5-4-launch-notes",
+                "canonical_url": "https://openai.com/index/gpt-5-4-launch-notes",
+                "domain": "openai.com",
+                "author": "OpenAI",
+        "published_at": "2026-03-18T17:00:00+00:00",
+                "source_family": "official",
+                "platform": "official",
+                "reliability_tier": "A",
+                "discovery_channel": "searxng",
+                "discovery_query": "OpenAI GPT-5.4 release notes",
+                "cleaned_text": "OpenAI's launch notes presented GPT-5.4 as a system with broader context handling, better tool use, and stronger performance on agent-like workflows. The company highlighted practical use cases, benchmark wins, and product integrations while acknowledging that evaluation of real-world reliability would continue after launch."
+            },
+            {
+                "title": "OpenAI system card addendum for GPT-5.4",
+                "url": "https://openai.com/index/gpt-5-4-system-card-addendum",
+                "canonical_url": "https://openai.com/index/gpt-5-4-system-card-addendum",
+                "domain": "openai.com",
+                "author": "OpenAI",
+        "published_at": "2026-03-20T10:30:00+00:00",
+                "source_family": "official",
+                "platform": "official",
+                "reliability_tier": "A",
+                "discovery_channel": "searxng",
+                "discovery_query": "OpenAI GPT-5.4 system card",
+                "cleaned_text": "The GPT-5.4 system card addendum focused on reliability, tool use boundaries, and the need for tighter supervision on longer delegated workflows. It framed the release as stronger on sustained tasks while warning that operators should still watch for ambiguity, brittle plans, and escalation failures."
+            }
+        ],
+        "web_articles": [
+            {
+                "title": "GPT-5.4 doesn't just add context, it raises the bar for delegated work",
+                "url": "https://www.ft.com/content/gpt54-delegated-work",
+                "canonical_url": "https://www.ft.com/content/gpt54-delegated-work",
+                "domain": "ft.com",
+                "author": "FT Alphaville",
+        "published_at": "2026-03-20T09:15:00+00:00",
+                "source_family": "analysis",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "OpenAI GPT-5.4 implications",
+                "cleaned_text": "The deeper significance of GPT-5.4 may be that expectations are shifting from answer quality toward sustained delegated work. That makes reliability, monitoring, and product economics the harder story. Critics argue that the launch still depends on carefully staged examples, but supporters say the product direction is becoming unmistakable."
+            },
+            {
+                "title": "Why GPT-5.4 may matter more for operators than benchmark watchers",
+                "url": "https://www.technologyreview.com/2026/03/15/gpt54-operators",
+                "canonical_url": "https://www.technologyreview.com/2026/03/15/gpt54-operators",
+                "domain": "technologyreview.com",
+                "author": "MIT Technology Review",
+        "published_at": "2026-03-20T12:10:00+00:00",
+                "source_family": "analysis",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "OpenAI GPT-5.4 operator analysis",
+                "cleaned_text": "The strongest reading of GPT-5.4 is that it pushes the conversation away from static benchmark wins and toward operational trust. Analysts argued that the real question is whether teams can hand the model longer delegated tasks without losing oversight, reliability, or confidence in the outcome."
+            }
+        ],
+        "reddit_posts": [
+            {
+                "title": "Developers are split on GPT-5.4 demos vs real workflows",
+                "url": "https://www.reddit.com/r/MachineLearning/comments/gpt54split",
+                "text": "Some of us are impressed by the tool use. Others think the demos are polished but the messy edges are still very real.",
+                "domain": "reddit.com",
+                "author": "agentloopdev",
+        "published_at": "2026-03-20T11:00:00+00:00",
+                "platform": "reddit",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "reddit",
+                "discovery_query": "OpenAI GPT-5.4 reaction",
+                "social_metrics": {"score": 420, "comments": 163}
+            }
+        ],
+        "bluesky_posts": [
+            {
+                "title": "The benchmark story is easy, workflow reliability is the hard part",
+                "url": "at://did:plc:gpt54/post/1",
+                "text": "The benchmark story is easy, workflow reliability is the hard part. GPT-5.4 will be judged on handoffs, tools, and supervision.",
+                "domain": "bsky.app",
+                "author": "aiwatcher.bsky.social",
+        "published_at": "2026-03-20T07:00:00+00:00",
+                "platform": "bluesky",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "bluesky",
+                "discovery_query": "OpenAI GPT-5.4 social posts",
+                "social_metrics": {"likes": 610, "reposts": 210, "replies": 58}
+            }
+        ],
+        "mastodon_posts": [
+            {
+                "title": "GPT-5.4 is interesting because it shifts the eval target",
+                "url": "https://mastodon.social/@ai/222",
+                "text": "GPT-5.4 is interesting because it shifts the eval target from answers to workflows.",
+                "domain": "mastodon.social",
+                "author": "ai@mastodon.social",
+        "published_at": "2026-03-20T09:00:00+00:00",
+                "platform": "mastodon",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "mastodon",
+                "discovery_query": "OpenAI GPT-5.4 social posts",
+                "social_metrics": {"reblogs": 31, "favourites": 94, "replies": 8}
+            },
+            {
+                "title": "Launch notes are strong, but workflow supervision is the real test",
+                "url": "https://mastodon.social/@ops/223",
+                "text": "Launch notes are strong, but workflow supervision is the real test for GPT-5.4 once people use it on delegated work.",
+                "domain": "mastodon.social",
+                "author": "ops@mastodon.social",
+        "published_at": "2026-03-20T12:40:00+00:00",
+                "platform": "mastodon",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "mastodon",
+                "discovery_query": "OpenAI GPT-5.4 operator reaction",
+                "social_metrics": {"reblogs": 22, "favourites": 81, "replies": 11}
+            }
+        ],
+        "insufficiency_reason": null
+    },
+    "breaking_topic": {
+        "topic": "The Atlantic ceasefire talks in March 2026",
+        "freshness_policy": "freshness-sensitive",
+        "wikipedia_pages": [
+            {
+                "title": "Atlantic ceasefire talks",
+                "url": "https://en.wikipedia.org/wiki/Atlantic_ceasefire_talks",
+                "page_id": "92561",
+                "revision_id": "1360022333",
+                "last_updated_at": "2026-03-18T10:00:00+00:00",
+                "lead": "The Atlantic ceasefire talks were a March 2026 diplomatic effort aimed at freezing a fast-moving regional conflict.",
+                "sections": {
+                    "Talks": "Diplomats tried to secure a pause in strikes while disagreements persisted over sequencing and monitoring.",
+                    "Debate": "Analysts disagreed over whether the talks were substantive or mainly political signaling."
+                }
+            }
+        ],
+        "youtube_videos": [
+            {
+                "video_id": "yt_break_01",
+                "url": "https://www.youtube.com/watch?v=yt_break_01",
+                "title": "Atlantic ceasefire talks explained",
+                "channel_name": "Global Desk",
+                "channel_id": "global_desk",
+                "upload_date": "2026-03-18",
+                "duration_seconds": 780,
+                "description": "Recent explainer on the diplomacy and military pressure.",
+                "chapters": ["Timeline", "Actors", "Why talks stalled"],
+                "transcript_quality": "generated_en",
+                "transcript_segments": [
+                    "Officials described the talks as constructive, but diplomats privately warned that sequencing remained unresolved.",
+                    "The real argument was whether a pause should come before verification or after it.",
+                    "That disagreement turned the ceasefire process into a test of leverage rather than trust."
+                ]
+            },
+            {
+                "video_id": "yt_break_02",
+                "url": "https://www.youtube.com/watch?v=yt_break_02",
+                "title": "Why Atlantic ceasefire monitoring may decide whether the pause holds",
+                "channel_name": "Policy Signal",
+                "channel_id": "policy_signal",
+                "upload_date": "2026-03-19",
+                "duration_seconds": 720,
+                "description": "Recent analysis of the verification fight inside the talks.",
+                "chapters": ["Monitoring", "Sequencing", "Leverage"],
+                "transcript_quality": "manual_en",
+                "transcript_segments": [
+                    "Analysts said the talks would stand or fall on whether monitoring came with real leverage and trusted verification.",
+                    "Even supporters of the ceasefire push admitted that sequencing disputes could easily break the pause.",
+                    "That made the diplomacy less about symbolism and more about enforcement design."
+                ]
+            }
+        ],
+        "news_articles": [
+            {
+                "title": "Negotiators push for Atlantic ceasefire despite disputes over sequencing",
+                "url": "https://www.reuters.com/world/atlantic-ceasefire-talks",
+                "canonical_url": "https://www.reuters.com/world/atlantic-ceasefire-talks",
+                "domain": "reuters.com",
+                "author": "Reuters",
+                "published_at": "2026-03-18T05:30:00+00:00",
+                "source_family": "news",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "gdelt",
+                "discovery_query": "Atlantic ceasefire talks latest updates",
+                "cleaned_text": "Reuters reported that negotiators sought a ceasefire while disputes over sequencing, monitoring, and guarantees remained unresolved. Officials publicly described progress, but multiple parties signaled that the hardest issues had not been settled."
+            },
+            {
+                "title": "Why the Atlantic talks may be more fragile than they look",
+                "url": "https://www.bbc.com/news/world-atlantic-talks-fragile",
+                "canonical_url": "https://www.bbc.com/news/world-atlantic-talks-fragile",
+                "domain": "bbc.com",
+                "author": "BBC World",
+                "published_at": "2026-03-18T07:10:00+00:00",
+                "source_family": "analysis",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "Atlantic ceasefire talks expert analysis",
+                "cleaned_text": "Analysts said the talks looked fragile because the parties were still trying to negotiate leverage at the same time they were negotiating peace. Supporters of the talks argued that even a symbolic pause mattered, while critics warned that the process could become a cover for regrouping."
+            },
+            {
+                "title": "Atlantic ceasefire talks hinge on monitors, guarantees, and the order of concessions",
+                "url": "https://apnews.com/article/atlantic-ceasefire-monitors-guarantees",
+                "canonical_url": "https://apnews.com/article/atlantic-ceasefire-monitors-guarantees",
+                "domain": "apnews.com",
+                "author": "Associated Press",
+                "published_at": "2026-03-19T06:20:00+00:00",
+                "source_family": "news",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "gdelt",
+                "discovery_query": "Atlantic ceasefire talks monitors guarantees",
+                "cleaned_text": "Associated Press reported that the negotiations turned on monitors, guarantees, and the order of concessions. Officials described the process as constructive, but diplomats warned that the verification architecture remained under active dispute."
+            }
+        ],
+        "official_documents": [
+            {
+                "title": "Joint statement on Atlantic ceasefire talks",
+                "url": "https://www.un.org/atlantic-ceasefire-joint-statement",
+                "canonical_url": "https://www.un.org/atlantic-ceasefire-joint-statement",
+                "domain": "un.org",
+                "author": "United Nations",
+                "published_at": "2026-03-18T04:40:00+00:00",
+                "source_family": "official",
+                "platform": "official",
+                "reliability_tier": "A",
+                "discovery_channel": "searxng",
+                "discovery_query": "Atlantic ceasefire talks official statement",
+                "cleaned_text": "The joint statement said delegates had agreed on an urgent framework for de-escalation talks while acknowledging that implementation details and verification remained under negotiation."
+            },
+            {
+                "title": "Mediator briefing on Atlantic ceasefire verification",
+                "url": "https://www.un.org/atlantic-ceasefire-verification-briefing",
+                "canonical_url": "https://www.un.org/atlantic-ceasefire-verification-briefing",
+                "domain": "un.org",
+                "author": "United Nations",
+                "published_at": "2026-03-19T05:10:00+00:00",
+                "source_family": "official",
+                "platform": "official",
+                "reliability_tier": "A",
+                "discovery_channel": "searxng",
+                "discovery_query": "Atlantic ceasefire talks verification briefing",
+                "cleaned_text": "The mediator briefing said a pause would depend on verification, observer access, and agreed sequencing between armed de-escalation steps and monitoring deployment."
+            }
+        ],
+        "web_articles": [
+            {
+                "title": "Atlantic ceasefire talks reveal the gap between pause and peace",
+                "url": "https://www.theguardian.com/world/2026/mar/atlantic-ceasefire-pause-peace",
+                "canonical_url": "https://www.theguardian.com/world/2026/mar/atlantic-ceasefire-pause-peace",
+                "domain": "theguardian.com",
+                "author": "The Guardian",
+                "published_at": "2026-03-18T09:00:00+00:00",
+                "source_family": "analysis",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "Atlantic ceasefire talks what critics say",
+                "cleaned_text": "The talks underscored the difference between securing a pause and securing a durable settlement. Analysts disagreed over whether the diplomatic process was buying time for a real agreement or simply delaying a renewed round of pressure."
+            },
+            {
+                "title": "Atlantic ceasefire diplomacy is really a fight over enforcement",
+                "url": "https://www.ft.com/content/atlantic-ceasefire-enforcement",
+                "canonical_url": "https://www.ft.com/content/atlantic-ceasefire-enforcement",
+                "domain": "ft.com",
+                "author": "Financial Times",
+                "published_at": "2026-03-19T11:00:00+00:00",
+                "source_family": "analysis",
+                "platform": "web",
+                "reliability_tier": "B",
+                "discovery_channel": "searxng",
+                "discovery_query": "Atlantic ceasefire talks enforcement analysis",
+                "cleaned_text": "The deeper dispute inside the Atlantic ceasefire talks was not whether a pause sounded desirable, but whether enforcement would be credible once battlefield pressure resumed. That left the diplomacy suspended between symbolic progress and operational distrust."
+            }
+        ],
+        "reddit_posts": [
+            {
+                "title": "Locals don't trust the sequencing fight",
+                "url": "https://www.reddit.com/r/worldnews/comments/atlantic1",
+                "text": "The sequencing fight makes people think each side still wants leverage more than peace.",
+                "domain": "reddit.com",
+                "author": "coastwatch",
+                "published_at": "2026-03-18T08:00:00+00:00",
+                "platform": "reddit",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "reddit",
+                "discovery_query": "Atlantic ceasefire talks reaction",
+                "social_metrics": {"score": 290, "comments": 95}
+            }
+        ],
+        "bluesky_posts": [
+            {
+                "title": "A pause is not a settlement",
+                "url": "at://did:plc:atlantic/post/1",
+                "text": "A pause is not a settlement. The talks may matter, but only if verification and sequencing are real.",
+                "domain": "bsky.app",
+                "author": "foreignpolicydesk.bsky.social",
+                "published_at": "2026-03-18T09:20:00+00:00",
+                "platform": "bluesky",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "bluesky",
+                "discovery_query": "Atlantic ceasefire talks social posts",
+                "social_metrics": {"likes": 830, "reposts": 260, "replies": 84}
+            }
+        ],
+        "mastodon_posts": [
+            {
+                "title": "Ceasefire sequencing is the whole argument",
+                "url": "https://mastodon.social/@conflict/333",
+                "text": "Ceasefire sequencing is the whole argument. If no one trusts monitoring, the pause can collapse fast.",
+                "domain": "mastodon.social",
+                "author": "conflict@mastodon.social",
+                "published_at": "2026-03-18T10:10:00+00:00",
+                "platform": "mastodon",
+                "source_family": "social",
+                "reliability_tier": "D",
+                "discovery_channel": "mastodon",
+                "discovery_query": "Atlantic ceasefire talks social posts",
+                "social_metrics": {"reblogs": 22, "favourites": 74, "replies": 11}
+            }
+        ],
+        "insufficiency_reason": null
+    },
+    "insufficient_topic": {
+        "topic": "The secret history of warehouse label color codes in one small industrial district",
+        "freshness_policy": "stable",
+        "wikipedia_pages": [],
+        "youtube_videos": [
+            {
+                "video_id": "yt_insufficient_01",
+                "url": "https://www.youtube.com/watch?v=yt_insufficient_01",
+                "title": "Old warehouse footage",
+                "channel_name": "Archive Snippets",
+                "channel_id": "archive_snippets",
+                "upload_date": "2022-05-10",
+                "duration_seconds": 80,
+                "description": "Short archival clips with no narration.",
+                "chapters": [],
+                "transcript_quality": "missing",
+                "transcript_segments": []
+            }
+        ],
+        "web_articles": [],
+        "news_articles": [],
+        "official_documents": [],
+        "reddit_posts": [],
+        "bluesky_posts": [],
+        "mastodon_posts": [],
+        "insufficiency_reason": "No usable reference or high-quality article base exists, and there are not enough evidence-grade sources to support a rich debate."
+    }
+}
